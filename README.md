@@ -186,12 +186,18 @@ On the Mac, use ⌘ instead of Ctrl. **Help › Keyboard shortcuts** shows this 
 
 ## Download
 
-**Coming soon.** The program will be published on this page, under *Releases*.
+| System | File | Status |
+| --- | --- | --- |
+| **Windows 10 / 11, 64-bit** | **[RetroLABS_Image_Studio_1.0-RC22_Windows_x64.exe](download/RetroLABS_Image_Studio_1.0-RC22_Windows_x64.exe?raw=1)** (12 MB) | Release candidate 1.0 RC22 |
+| macOS 11 or later, Apple Silicon | — | Coming soon |
 
-| System | How it runs |
-| --- | --- |
-| Windows 10 / 11, 64-bit | In its own window. It needs Microsoft Edge WebView2, which comes with Windows 11 and an up-to-date Windows 10. Without it, the program opens in the browser |
-| macOS 11 or later, Apple Silicon | Through Terminal, with the interface in the browser |
+- **No installation.** Download the `.exe` and double-click it. It opens in its own window and needs Microsoft Edge WebView2, which comes with Windows 11 and an up-to-date Windows 10. Without WebView2, the program says so and opens in the browser.
+- **Windows SmartScreen:** the program is not digitally signed yet, so Windows may show *"Windows protected your PC"*. Click **More info › Run anyway**.
+- **Checking the download:** the SHA-256 is in [`download/SHA256SUMS.txt`](download/SHA256SUMS.txt):
+  `dd341253c9ffb5d2bfe379974f6469c4917de4cc46438141203d99658dc882de`.
+  In PowerShell: `Get-FileHash .\RetroLABS_Image_Studio_1.0-RC22_Windows_x64.exe`.
+- Writing and reading CF cards asks for administrator permission (the UAC window). Nothing else needs it.
+- The program keeps only its settings (language, recent files) in your user folder. Images you read from cards go to *Documents › RetroLABS › Leituras*.
 
 ## Status
 
